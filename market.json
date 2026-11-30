@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:45:57.530864+08:00",
+  "updated": "2026-11-30T08:31:39.401285+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1194,6 +1194,24 @@
       "bias": "偏多"
     },
     {
+      "name": "沪铅",
+      "price": 15365.0,
+      "change_pct": -0.45351,
+      "basis": -0.035979258077383336,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -4.27
+      ],
+      "inventory_desc": "去库-4.3%",
+      "supply_desc": "—",
+      "policy_desc": "环保",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 9.0,
+      "total": 1,
+      "bias": "中性"
+    },
+    {
       "name": "热卷",
       "price": 3199.0,
       "change_pct": 0.94667,
@@ -1364,24 +1382,6 @@
       "policy_desc": "—",
       "funds_desc": "空头集中 减仓",
       "member_net": 15.6,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "沪铅",
-      "price": 15365.0,
-      "change_pct": -0.45351,
-      "basis": -0.035979258077383336,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -4.27
-      ],
-      "inventory_desc": "去库-4.3%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 9.0,
       "total": 0,
       "bias": "中性"
     },
