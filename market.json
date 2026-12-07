@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:45:59.628129+08:00",
+  "updated": "2026-12-07T08:31:57.761199+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1521,6 +1521,24 @@
       "bias": "中性"
     },
     {
+      "name": "沪金",
+      "price": 807.78,
+      "change_pct": 0.6780200000000001,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 4.2,
+      "total": -1,
+      "bias": "中性"
+    },
+    {
       "name": "沪银",
       "price": 10920.0,
       "change_pct": 0.85896,
@@ -1858,24 +1876,6 @@
       "member_net": 7.9,
       "total": -1,
       "bias": "中性"
-    },
-    {
-      "name": "沪金",
-      "price": 807.78,
-      "change_pct": 0.6780200000000001,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        0.0
-      ],
-      "inventory_desc": "稳定",
-      "supply_desc": "—",
-      "policy_desc": "加息",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 4.2,
-      "total": -2,
-      "bias": "偏空"
     },
     {
       "name": "氧化铝",
