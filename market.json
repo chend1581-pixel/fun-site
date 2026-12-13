@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:45:56.162803+08:00",
+  "updated": "2026-12-13T08:32:13.291787+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1212,24 +1212,6 @@
       "bias": "中性"
     },
     {
-      "name": "铁矿石",
-      "price": 635.5,
-      "change_pct": -0.46985000000000005,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -3.12
-      ],
-      "inventory_desc": "去库-3.1%",
-      "supply_desc": "停产",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 18.8,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
       "name": "豆油",
       "price": 8340.0,
       "change_pct": -0.53667,
@@ -1403,6 +1385,24 @@
       "policy_desc": "—",
       "funds_desc": "空头集中 减仓",
       "member_net": 16.6,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "铁矿石",
+      "price": 635.5,
+      "change_pct": -0.46985000000000005,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -3.12
+      ],
+      "inventory_desc": "去库-3.1%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 增仓",
+      "member_net": 18.8,
       "total": 0,
       "bias": "中性"
     },
