@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:46:00.665559+08:00",
+  "updated": "2026-12-21T08:31:55.727939+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1638,21 +1638,6 @@
       "bias": "中性"
     },
     {
-      "name": "沪铜",
-      "price": 91210.0,
-      "change_pct": 0.05485,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": null,
-      "inventory_desc": "—",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 21.1,
-      "total": -1,
-      "bias": "中性"
-    },
-    {
       "name": "沪铅",
       "price": 15310.0,
       "change_pct": -0.06527,
@@ -1872,6 +1857,21 @@
       "bias": "中性"
     },
     {
+      "name": "苹果",
+      "price": 4920.0,
+      "change_pct": 3.1446500000000004,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": null,
+      "inventory_desc": "—",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 5.0,
+      "total": -1,
+      "bias": "中性"
+    },
+    {
       "name": "红枣",
       "price": 5155.0,
       "change_pct": 1.3766,
@@ -1888,6 +1888,21 @@
       "member_net": 8.9,
       "total": -1,
       "bias": "中性"
+    },
+    {
+      "name": "沪铜",
+      "price": 91210.0,
+      "change_pct": 0.05485,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": null,
+      "inventory_desc": "—",
+      "supply_desc": "—",
+      "policy_desc": "加息",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 21.1,
+      "total": -2,
+      "bias": "偏空"
     },
     {
       "name": "沪镍",
@@ -1922,21 +1937,6 @@
       "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
       "member_net": 8.1,
-      "total": -2,
-      "bias": "偏空"
-    },
-    {
-      "name": "苹果",
-      "price": 4920.0,
-      "change_pct": 3.1446500000000004,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": null,
-      "inventory_desc": "—",
-      "supply_desc": "停产/增产",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 5.0,
       "total": -2,
       "bias": "偏空"
     },
