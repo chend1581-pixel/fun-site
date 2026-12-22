@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:45:57.494898+08:00",
+  "updated": "2026-12-22T08:32:01.400819+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1107,45 +1107,9 @@
   ],
   "fundamental": [
     {
-      "name": "沪锡",
-      "price": 319020.0,
-      "change_pct": -0.12835,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -15.54
-      ],
-      "inventory_desc": "去库-15.5%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "多头集中 增仓",
-      "member_net": -14.1,
-      "total": 2,
-      "bias": "偏多"
-    },
-    {
-      "name": "棕榈油",
-      "price": 9172.0,
-      "change_pct": -0.39096000000000003,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -1.63
-      ],
-      "inventory_desc": "去库-1.6%",
-      "supply_desc": "减产",
-      "policy_desc": "—",
-      "funds_desc": "均衡 减仓",
-      "member_net": -0.3,
-      "total": 2,
-      "bias": "偏多"
-    },
-    {
       "name": "豆油",
-      "price": 8269.0,
-      "change_pct": -0.67267,
+      "price": 8367.0,
+      "change_pct": 0.5045,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1155,102 +1119,66 @@
       "inventory_desc": "稳定",
       "supply_desc": "减产",
       "policy_desc": "—",
-      "funds_desc": "多头集中 减仓",
-      "member_net": -14.0,
+      "funds_desc": "多头集中",
+      "member_net": -11.7,
       "total": 2,
       "bias": "偏多"
     },
     {
-      "name": "甲醇",
-      "price": 3244.0,
-      "change_pct": 0.40235000000000004,
+      "name": "焦煤",
+      "price": 1376.5,
+      "change_pct": -0.5778300000000001,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "decrease",
-        -4.24
+        -12.5
       ],
-      "inventory_desc": "去库-4.2%",
-      "supply_desc": "—",
+      "inventory_desc": "去库-12.5%",
+      "supply_desc": "停产",
       "policy_desc": "—",
-      "funds_desc": "多头集中 增仓",
-      "member_net": -14.8,
+      "funds_desc": "均衡 增仓",
+      "member_net": 1.7,
       "total": 2,
       "bias": "偏多"
     },
     {
       "name": "菜油",
-      "price": 9258.0,
-      "change_pct": -0.04319,
+      "price": 9286.0,
+      "change_pct": -0.13979999999999998,
       "basis": null,
       "basis_desc": "平水",
       "inventory": null,
       "inventory_desc": "—",
       "supply_desc": "减产",
       "policy_desc": "—",
-      "funds_desc": "多头集中 减仓",
-      "member_net": -13.3,
+      "funds_desc": "多头集中 增仓",
+      "member_net": -22.7,
       "total": 2,
       "bias": "偏多"
     },
     {
-      "name": "碳酸锂",
-      "price": 91500.0,
-      "change_pct": 1.39628,
+      "name": "沪锌",
+      "price": 23765.0,
+      "change_pct": -0.2309,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "decrease",
-        -0.9
+        -9.22
       ],
-      "inventory_desc": "去库-0.9%",
-      "supply_desc": "去库",
-      "policy_desc": "—",
-      "funds_desc": "—",
-      "member_net": null,
-      "total": 2,
-      "bias": "偏多"
-    },
-    {
-      "name": "热卷",
-      "price": 3103.0,
-      "change_pct": -0.67222,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -16.69
-      ],
-      "inventory_desc": "去库-16.7%",
+      "inventory_desc": "去库-9.2%",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "均衡",
-      "member_net": 2.0,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
-      "name": "不锈钢",
-      "price": 13785.0,
-      "change_pct": -0.14488,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -9.99
-      ],
-      "inventory_desc": "去库-10.0%",
-      "supply_desc": "—",
-      "policy_desc": "反倾销",
-      "funds_desc": "空头集中",
-      "member_net": 12.0,
+      "funds_desc": "均衡 增仓",
+      "member_net": -0.3,
       "total": 1,
       "bias": "中性"
     },
     {
       "name": "沥青",
-      "price": 4215.0,
-      "change_pct": 0.45281000000000005,
+      "price": 4242.0,
+      "change_pct": 0.52133,
       "basis": null,
       "basis_desc": "平水",
       "inventory": null,
@@ -1258,122 +1186,32 @@
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "多头集中",
-      "member_net": -11.7,
+      "member_net": -12.7,
       "total": 1,
       "bias": "中性"
     },
     {
-      "name": "氧化铝",
-      "price": 2659.0,
-      "change_pct": 0.3775,
+      "name": "橡胶",
+      "price": 20065.0,
+      "change_pct": -0.19895999999999997,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
-        "decrease",
-        -19.35
+        "increase",
+        2.53
       ],
-      "inventory_desc": "去库-19.4%",
+      "inventory_desc": "累库2.5%",
       "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "均衡",
-      "member_net": -0.9,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
-      "name": "豆粕",
-      "price": 2899.0,
-      "change_pct": 0.10359,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        0.0
-      ],
-      "inventory_desc": "稳定",
-      "supply_desc": "—",
-      "policy_desc": "—",
+      "policy_desc": "反倾销",
       "funds_desc": "多头集中",
-      "member_net": -8.9,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
-      "name": "玉米",
-      "price": 2162.0,
-      "change_pct": 0.27829,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        0.0
-      ],
-      "inventory_desc": "稳定",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "多头集中 增仓",
-      "member_net": -11.6,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
-      "name": "聚丙烯",
-      "price": 8505.0,
-      "change_pct": -0.71212,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -4.34
-      ],
-      "inventory_desc": "去库-4.3%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "均衡 增仓",
-      "member_net": -0.9,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
-      "name": "PTA",
-      "price": 6024.0,
-      "change_pct": -0.62686,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        0.0
-      ],
-      "inventory_desc": "稳定",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "多头集中 增仓",
       "member_net": -7.6,
       "total": 1,
       "bias": "中性"
     },
     {
-      "name": "锰硅",
-      "price": 5872.0,
-      "change_pct": 0.20478,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -4.48
-      ],
-      "inventory_desc": "去库-4.5%",
-      "supply_desc": "—",
-      "policy_desc": "反倾销",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 5.2,
-      "total": 1,
-      "bias": "中性"
-    },
-    {
-      "name": "短纤",
-      "price": 7784.0,
-      "change_pct": -1.16811,
+      "name": "豆粕",
+      "price": 2972.0,
+      "change_pct": 1.22616,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1382,16 +1220,34 @@
       ],
       "inventory_desc": "稳定",
       "supply_desc": "—",
-      "policy_desc": "反倾销",
-      "funds_desc": "均衡 增仓",
-      "member_net": -0.6,
+      "policy_desc": "—",
+      "funds_desc": "多头集中 增仓",
+      "member_net": -8.8,
       "total": 1,
       "bias": "中性"
     },
     {
-      "name": "花生",
-      "price": 7586.0,
-      "change_pct": 0.02637,
+      "name": "棕榈油",
+      "price": 9328.0,
+      "change_pct": 0.45228999999999997,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "减产",
+      "policy_desc": "—",
+      "funds_desc": "均衡 增仓",
+      "member_net": 0.9,
+      "total": 1,
+      "bias": "中性"
+    },
+    {
+      "name": "玉米",
+      "price": 2148.0,
+      "change_pct": -0.18587,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1402,173 +1258,32 @@
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "多头集中",
-      "member_net": -2.8,
+      "member_net": -10.6,
       "total": 1,
       "bias": "中性"
     },
     {
-      "name": "沪铝",
-      "price": 19215.0,
-      "change_pct": 0.28706,
+      "name": "聚丙烯",
+      "price": 8480.0,
+      "change_pct": -0.0707,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "decrease",
-        -8.03
+        -0.92
       ],
-      "inventory_desc": "去库-8.0%",
+      "inventory_desc": "去库-0.9%",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "空头集中",
-      "member_net": 12.8,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "沪锌",
-      "price": 23875.0,
-      "change_pct": 0.7384,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -11.06
-      ],
-      "inventory_desc": "去库-11.1%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 3.8,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "沪银",
-      "price": 10284.0,
-      "change_pct": -0.64728,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -2.18
-      ],
-      "inventory_desc": "去库-2.2%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中",
-      "member_net": 21.7,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "橡胶",
-      "price": 20220.0,
-      "change_pct": -0.54107,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "increase",
-        0.51
-      ],
-      "inventory_desc": "累库0.5%",
-      "supply_desc": "—",
-      "policy_desc": "反倾销",
-      "funds_desc": "均衡",
+      "funds_desc": "均衡 增仓",
       "member_net": -1.3,
-      "total": 0,
+      "total": 1,
       "bias": "中性"
     },
     {
-      "name": "纸浆",
-      "price": 4594.0,
-      "change_pct": 0.43724999999999997,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -12.88
-      ],
-      "inventory_desc": "去库-12.9%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中",
-      "member_net": 19.3,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "豆一",
-      "price": 5180.0,
-      "change_pct": 0.05795,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        -0.11
-      ],
-      "inventory_desc": "稳定",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "均衡 增仓",
-      "member_net": 1.1,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "焦煤",
-      "price": 1362.0,
-      "change_pct": -1.12523,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": null,
-      "inventory_desc": "—",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "均衡",
-      "member_net": -1.6,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "PVC",
-      "price": 5112.0,
-      "change_pct": -1.1983000000000001,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -3.34
-      ],
-      "inventory_desc": "去库-3.3%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 19.5,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "乙二醇",
-      "price": 4966.0,
-      "change_pct": -0.85845,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -0.64
-      ],
-      "inventory_desc": "去库-0.6%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 11.6,
-      "total": 0,
-      "bias": "中性"
-    },
-    {
-      "name": "苯乙烯",
-      "price": 8948.0,
-      "change_pct": 0.16792,
+      "name": "PTA",
+      "price": 5956.0,
+      "change_pct": -0.36801999999999996,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1578,15 +1293,15 @@
       "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "均衡 增仓",
-      "member_net": 1.4,
-      "total": 0,
+      "funds_desc": "多头集中 减仓",
+      "member_net": -6.9,
+      "total": 1,
       "bias": "中性"
     },
     {
-      "name": "纯碱",
-      "price": 1013.0,
-      "change_pct": 0.8964099999999999,
+      "name": "甲醇",
+      "price": 3206.0,
+      "change_pct": -0.58915,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1595,16 +1310,34 @@
       ],
       "inventory_desc": "稳定",
       "supply_desc": "—",
-      "policy_desc": "反倾销",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 29.3,
-      "total": 0,
+      "policy_desc": "—",
+      "funds_desc": "多头集中 增仓",
+      "member_net": -13.2,
+      "total": 1,
+      "bias": "中性"
+    },
+    {
+      "name": "玻璃",
+      "price": 917.0,
+      "change_pct": 0.9911899999999999,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "多头集中 增仓",
+      "member_net": -5.7,
+      "total": 1,
       "bias": "中性"
     },
     {
       "name": "尿素",
-      "price": 1819.0,
-      "change_pct": 1.33705,
+      "price": 1841.0,
+      "change_pct": 1.8815700000000002,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1614,120 +1347,396 @@
       "inventory_desc": "稳定",
       "supply_desc": "检修",
       "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 3.0,
-      "total": 0,
+      "funds_desc": "均衡 增仓",
+      "member_net": -1.3,
+      "total": 1,
       "bias": "中性"
     },
     {
       "name": "棉花",
-      "price": 15410.0,
-      "change_pct": 0.52185,
+      "price": 15370.0,
+      "change_pct": -0.42112,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": null,
+      "inventory_desc": "—",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "多头集中 增仓",
+      "member_net": -4.2,
+      "total": 1,
+      "bias": "中性"
+    },
+    {
+      "name": "硅铁",
+      "price": 5866.0,
+      "change_pct": 0.47961999999999994,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -2.99
+      ],
+      "inventory_desc": "去库-3.0%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "均衡 增仓",
+      "member_net": 1.0,
+      "total": 1,
+      "bias": "中性"
+    },
+    {
+      "name": "碳酸锂",
+      "price": 89800.0,
+      "change_pct": -2.15733,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -14.75
+      ],
+      "inventory_desc": "去库-14.8%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "—",
+      "member_net": null,
+      "total": 1,
+      "bias": "中性"
+    },
+    {
+      "name": "沪铝",
+      "price": 19135.0,
+      "change_pct": -0.15654,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -6.57
+      ],
+      "inventory_desc": "去库-6.6%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中",
+      "member_net": 10.1,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "沪镍",
+      "price": 114530.0,
+      "change_pct": -0.47793,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -0.9
+      ],
+      "inventory_desc": "去库-0.9%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 增仓",
+      "member_net": 15.6,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "沪锡",
+      "price": 320850.0,
+      "change_pct": 0.37855,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "increase",
-        12.24
+        11.36
       ],
-      "inventory_desc": "累库12.2%",
+      "inventory_desc": "累库11.4%",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "多头集中",
-      "member_net": -4.0,
+      "funds_desc": "多头集中 增仓",
+      "member_net": -15.1,
       "total": 0,
       "bias": "中性"
     },
     {
       "name": "沪铅",
-      "price": 15310.0,
-      "change_pct": -0.06527,
+      "price": 15600.0,
+      "change_pct": 0.84034,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -0.94
+      ],
+      "inventory_desc": "去库-0.9%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 增仓",
+      "member_net": 7.6,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "热卷",
+      "price": 3100.0,
+      "change_pct": -0.35358,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "stable",
-        -0.46
+        0.0
       ],
       "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
+      "funds_desc": "均衡 增仓",
+      "member_net": 0.5,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "不锈钢",
+      "price": 13725.0,
+      "change_pct": -0.29059,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        -0.15
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "反倾销",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 7.0,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "豆一",
+      "price": 5144.0,
+      "change_pct": -0.75246,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        -0.27
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "均衡 增仓",
+      "member_net": 1.5,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "焦炭",
+      "price": 1982.5,
+      "change_pct": -0.67635,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "停产",
+      "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
-      "member_net": 12.0,
+      "member_net": 4.2,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "PVC",
+      "price": 5148.0,
+      "change_pct": 0.09722,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -1.44
+      ],
+      "inventory_desc": "去库-1.4%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中",
+      "member_net": 17.6,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "苯乙烯",
+      "price": 8839.0,
+      "change_pct": -0.90807,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "均衡 增仓",
+      "member_net": -1.9,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "纯碱",
+      "price": 1026.0,
+      "change_pct": 0.48972,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "反倾销",
+      "funds_desc": "空头集中 增仓",
+      "member_net": 22.8,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "菜粕",
+      "price": 2225.0,
+      "change_pct": 0.6332,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": null,
+      "inventory_desc": "—",
+      "supply_desc": "减产",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 2.9,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "锰硅",
+      "price": 5892.0,
+      "change_pct": 0.13596,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -1.66
+      ],
+      "inventory_desc": "去库-1.7%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 2.9,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "短纤",
+      "price": 7706.0,
+      "change_pct": -0.36204000000000003,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": null,
+      "inventory_desc": "—",
+      "supply_desc": "—",
+      "policy_desc": "反倾销",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 5.1,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "花生",
+      "price": 7530.0,
+      "change_pct": -0.8949699999999999,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "均衡 增仓",
+      "member_net": -2.0,
+      "total": 0,
+      "bias": "中性"
+    },
+    {
+      "name": "沪铜",
+      "price": 91760.0,
+      "change_pct": 0.0,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -15.15
+      ],
+      "inventory_desc": "去库-15.2%",
+      "supply_desc": "—",
+      "policy_desc": "加息",
+      "funds_desc": "空头集中 增仓",
+      "member_net": 18.9,
       "total": -1,
       "bias": "中性"
     },
     {
       "name": "沪金",
-      "price": 792.32,
-      "change_pct": -0.65451,
+      "price": 783.84,
+      "change_pct": -0.81992,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "stable",
-        0.0
+        -0.01
       ],
       "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中",
-      "member_net": 6.9,
+      "member_net": 7.8,
       "total": -1,
       "bias": "中性"
     },
     {
       "name": "螺纹钢",
-      "price": 2943.0,
-      "change_pct": -0.54072,
+      "price": 2939.0,
+      "change_pct": -0.44038000000000005,
       "basis": null,
       "basis_desc": "平水",
       "inventory": null,
       "inventory_desc": "—",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 10.1,
+      "funds_desc": "空头集中",
+      "member_net": 11.1,
       "total": -1,
       "bias": "中性"
     },
     {
       "name": "燃油",
-      "price": 3680.0,
-      "change_pct": 0.32715,
+      "price": 3678.0,
+      "change_pct": 0.4095,
       "basis": null,
       "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        0.0
-      ],
-      "inventory_desc": "稳定",
+      "inventory": null,
+      "inventory_desc": "—",
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
-      "member_net": 9.7,
+      "member_net": 16.9,
       "total": -1,
       "bias": "中性"
     },
     {
-      "name": "铁矿石",
-      "price": 620.0,
-      "change_pct": -0.8,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -10.31
-      ],
-      "inventory_desc": "去库-10.3%",
-      "supply_desc": "高库存",
-      "policy_desc": "—",
-      "funds_desc": "空头集中",
-      "member_net": 19.4,
-      "total": -1,
-      "bias": "中性"
-    },
-    {
-      "name": "焦炭",
-      "price": 1983.0,
-      "change_pct": -0.87478,
+      "name": "氧化铝",
+      "price": 2682.0,
+      "change_pct": 0.7891799999999999,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1737,15 +1746,15 @@
       "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 3.2,
+      "funds_desc": "空头集中",
+      "member_net": 3.3,
       "total": -1,
       "bias": "中性"
     },
     {
       "name": "塑料",
-      "price": 8156.0,
-      "change_pct": -0.39081999999999995,
+      "price": 8110.0,
+      "change_pct": -0.13545000000000001,
       "basis": null,
       "basis_desc": "平水",
       "inventory": null,
@@ -1753,29 +1762,14 @@
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
-      "member_net": 5.4,
+      "member_net": 3.6,
       "total": -1,
       "bias": "中性"
     },
     {
-      "name": "鸡蛋",
-      "price": 2799.0,
-      "change_pct": -0.85016,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": null,
-      "inventory_desc": "—",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 8.0,
-      "total": -1,
-      "bias": "中性"
-    },
-    {
-      "name": "生猪",
-      "price": 8655.0,
-      "change_pct": -1.1421999999999999,
+      "name": "乙二醇",
+      "price": 4954.0,
+      "change_pct": -0.08068,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1786,18 +1780,54 @@
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
-      "member_net": 6.0,
+      "member_net": 4.1,
       "total": -1,
       "bias": "中性"
     },
     {
-      "name": "玻璃",
-      "price": 896.0,
-      "change_pct": 0.56117,
+      "name": "鸡蛋",
+      "price": 2843.0,
+      "change_pct": 0.17618,
       "basis": null,
       "basis_desc": "平水",
       "inventory": null,
       "inventory_desc": "—",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 减仓",
+      "member_net": 5.6,
+      "total": -1,
+      "bias": "中性"
+    },
+    {
+      "name": "生猪",
+      "price": 8635.0,
+      "change_pct": -1.03152,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中",
+      "member_net": 5.2,
+      "total": -1,
+      "bias": "中性"
+    },
+    {
+      "name": "LPG",
+      "price": 5771.0,
+      "change_pct": -1.66979,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
@@ -1807,8 +1837,8 @@
     },
     {
       "name": "白糖",
-      "price": 5218.0,
-      "change_pct": 0.38476,
+      "price": 5168.0,
+      "change_pct": -0.90125,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1819,51 +1849,36 @@
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中",
-      "member_net": 20.3,
-      "total": -1,
-      "bias": "中性"
-    },
-    {
-      "name": "菜粕",
-      "price": 2198.0,
-      "change_pct": 0.5489499999999999,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": null,
-      "inventory_desc": "—",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 5.5,
-      "total": -1,
-      "bias": "中性"
-    },
-    {
-      "name": "硅铁",
-      "price": 5848.0,
-      "change_pct": 1.3167,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "stable",
-        -0.07
-      ],
-      "inventory_desc": "稳定",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 2.1,
+      "member_net": 19.2,
       "total": -1,
       "bias": "中性"
     },
     {
       "name": "苹果",
-      "price": 4920.0,
-      "change_pct": 3.1446500000000004,
+      "price": 4884.0,
+      "change_pct": -0.30618,
       "basis": null,
       "basis_desc": "平水",
       "inventory": null,
       "inventory_desc": "—",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "空头集中 增仓",
+      "member_net": 13.7,
+      "total": -1,
+      "bias": "中性"
+    },
+    {
+      "name": "红枣",
+      "price": 5310.0,
+      "change_pct": 3.71094,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "stable",
+        0.0
+      ],
+      "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
       "funds_desc": "空头集中 减仓",
@@ -1872,9 +1887,9 @@
       "bias": "中性"
     },
     {
-      "name": "红枣",
-      "price": 5155.0,
-      "change_pct": 1.3766,
+      "name": "烧碱",
+      "price": 1524.0,
+      "change_pct": 0.26316,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1884,66 +1899,51 @@
       "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 8.9,
+      "funds_desc": "空头集中",
+      "member_net": 10.8,
       "total": -1,
       "bias": "中性"
     },
     {
-      "name": "沪铜",
-      "price": 91210.0,
-      "change_pct": 0.05485,
+      "name": "沪银",
+      "price": 10041.0,
+      "change_pct": -1.9337799999999998,
       "basis": null,
       "basis_desc": "平水",
-      "inventory": null,
-      "inventory_desc": "—",
+      "inventory": [
+        "stable",
+        -0.09
+      ],
+      "inventory_desc": "稳定",
       "supply_desc": "—",
       "policy_desc": "加息",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 21.1,
+      "funds_desc": "空头集中",
+      "member_net": 21.7,
       "total": -2,
       "bias": "偏空"
     },
     {
-      "name": "沪镍",
-      "price": 115010.0,
-      "change_pct": -0.25152,
+      "name": "纸浆",
+      "price": 4596.0,
+      "change_pct": 0.52493,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
         "increase",
-        0.75
+        0.57
       ],
-      "inventory_desc": "累库0.8%",
+      "inventory_desc": "累库0.6%",
       "supply_desc": "—",
       "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 16.2,
+      "funds_desc": "空头集中",
+      "member_net": 18.6,
       "total": -2,
       "bias": "偏空"
     },
     {
-      "name": "LPG",
-      "price": 5950.0,
-      "change_pct": 1.15607,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "increase",
-        5.83
-      ],
-      "inventory_desc": "累库5.8%",
-      "supply_desc": "—",
-      "policy_desc": "—",
-      "funds_desc": "空头集中 增仓",
-      "member_net": 8.1,
-      "total": -2,
-      "bias": "偏空"
-    },
-    {
-      "name": "烧碱",
-      "price": 1523.0,
-      "change_pct": 1.5333299999999999,
+      "name": "铁矿石",
+      "price": 620.5,
+      "change_pct": 0.16142,
       "basis": null,
       "basis_desc": "平水",
       "inventory": [
@@ -1951,10 +1951,10 @@
         0.0
       ],
       "inventory_desc": "稳定",
-      "supply_desc": "累库",
+      "supply_desc": "高库存",
       "policy_desc": "—",
-      "funds_desc": "空头集中 减仓",
-      "member_net": 9.3,
+      "funds_desc": "空头集中 增仓",
+      "member_net": 14.9,
       "total": -2,
       "bias": "偏空"
     }
