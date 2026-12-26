@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:30:59.686835+08:00",
+  "updated": "2026-12-26T22:46:00.869016+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -191,6 +191,20 @@
       "signal": "温和上涨",
       "strength": 1,
       "desc": "价格上行，量仓配合一般"
+    },
+    {
+      "name": "红枣",
+      "symbol": "CJ0",
+      "price": 5105.0,
+      "change_pct": -1.35266,
+      "volume": 347182.0,
+      "position": 352871.0,
+      "main_contract": "CJ2705",
+      "vol_ratio": 0.6797897607232669,
+      "oi_change_pct": 0.0,
+      "signal": "下跌衰竭",
+      "strength": 1,
+      "desc": "价跌缩量，抛压减轻"
     },
     {
       "name": "LPG",
@@ -923,14 +937,6 @@
       "trend": "中性"
     },
     {
-      "name": "红枣",
-      "price": null,
-      "support": 4980.0,
-      "resistance": 6115.0,
-      "institution": "—",
-      "trend": "中性"
-    },
-    {
       "name": "碳酸锂",
       "price": 84640.0,
       "support": 79700.0,
@@ -1079,6 +1085,14 @@
       "price": 7624.0,
       "support": 7358.0,
       "resistance": 8066.0,
+      "institution": "空头集中",
+      "trend": "震荡偏弱"
+    },
+    {
+      "name": "红枣",
+      "price": 5105.0,
+      "support": 4980.0,
+      "resistance": 6115.0,
       "institution": "空头集中",
       "trend": "震荡偏弱"
     },
@@ -2973,6 +2987,21 @@
       "time": "2026-12-26 12:29:44",
       "source": "东方财富全球",
       "url": "https://finance.eastmoney.com/a/202612263964921924.html"
+    },
+    {
+      "product": "全球宏观",
+      "title": "受超强厄尔尼诺影响 多国遭遇极端天气",
+      "content": "【受超强厄尔尼诺影响 多国遭遇极端天气】受当前超强厄尔尼诺现象影响，南美洲和非洲多国近期持续遭遇异常天气。巴西广袤的亚马孙地区长期处于干旱状态的同时，厄瓜多尔、秘鲁、巴拉圭和刚果（金）等多国遭遇暴雨侵袭，并造成人员伤亡。",
+      "level": 2,
+      "score": 5,
+      "keywords": [
+        "暴雨",
+        "干旱"
+      ],
+      "sentiment": "neutral",
+      "time": "2026-12-26 22:22:46",
+      "source": "东方财富全球",
+      "url": "https://finance.eastmoney.com/a/202612263965137423.html"
     },
     {
       "product": "全球宏观",
