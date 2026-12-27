@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:46:00.869016+08:00",
+  "updated": "2026-12-27T08:32:11.058395+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1107,24 +1107,6 @@
   ],
   "fundamental": [
     {
-      "name": "甲醇",
-      "price": 3243.0,
-      "change_pct": 0.83955,
-      "basis": null,
-      "basis_desc": "平水",
-      "inventory": [
-        "decrease",
-        -2.33
-      ],
-      "inventory_desc": "去库-2.3%",
-      "supply_desc": "去库",
-      "policy_desc": "—",
-      "funds_desc": "多头集中",
-      "member_net": -13.8,
-      "total": 3,
-      "bias": "偏多"
-    },
-    {
       "name": "沪锡",
       "price": 316880.0,
       "change_pct": -1.02758,
@@ -1157,6 +1139,24 @@
       "policy_desc": "反倾销",
       "funds_desc": "多头集中 增仓",
       "member_net": -13.5,
+      "total": 2,
+      "bias": "偏多"
+    },
+    {
+      "name": "甲醇",
+      "price": 3243.0,
+      "change_pct": 0.83955,
+      "basis": null,
+      "basis_desc": "平水",
+      "inventory": [
+        "decrease",
+        -2.33
+      ],
+      "inventory_desc": "去库-2.3%",
+      "supply_desc": "—",
+      "policy_desc": "—",
+      "funds_desc": "多头集中",
+      "member_net": -13.8,
       "total": 2,
       "bias": "偏多"
     },
