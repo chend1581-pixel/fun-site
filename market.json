@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:46:00.343076+08:00",
+  "updated": "2026-12-28T08:31:52.855581+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1925,11 +1925,11 @@
         4.0
       ],
       "inventory_desc": "累库4.0%",
-      "supply_desc": "—",
+      "supply_desc": "累库",
       "policy_desc": "—",
       "funds_desc": "空头集中 增仓",
       "member_net": 13.9,
-      "total": -2,
+      "total": -3,
       "bias": "偏空"
     }
   ],
