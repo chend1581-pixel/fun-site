@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:46:00.794938+08:00",
+  "updated": "2027-01-02T08:32:13.139576+08:00",
   "btc": {
     "updated": "2026-10-31T13:24:26.567735+08:00",
     "symbol": "BTCUSDT",
@@ -1477,7 +1477,7 @@
       "basis_desc": "平水",
       "inventory": null,
       "inventory_desc": "—",
-      "supply_desc": "供不应求",
+      "supply_desc": "停产",
       "policy_desc": "—",
       "funds_desc": "空头集中 减仓",
       "member_net": 13.1,
